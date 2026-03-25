@@ -1,0 +1,14 @@
+C:\Users\kulik\source\repos\BasicDataStructures\BasicDataStructures\bin\Debug\net8.0\BasicDataStructures.exe
+C:\Users\kulik\source\repos\BasicDataStructures\BasicDataStructures\bin\Debug\net8.0\BasicDataStructures.deps.json
+C:\Users\kulik\source\repos\BasicDataStructures\BasicDataStructures\bin\Debug\net8.0\BasicDataStructures.runtimeconfig.json
+C:\Users\kulik\source\repos\BasicDataStructures\BasicDataStructures\bin\Debug\net8.0\BasicDataStructures.dll
+C:\Users\kulik\source\repos\BasicDataStructures\BasicDataStructures\bin\Debug\net8.0\BasicDataStructures.pdb
+C:\Users\kulik\source\repos\BasicDataStructures\BasicDataStructures\obj\Debug\net8.0\BasicDataStructures.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\kulik\source\repos\BasicDataStructures\BasicDataStructures\obj\Debug\net8.0\BasicDataStructures.AssemblyInfoInputs.cache
+C:\Users\kulik\source\repos\BasicDataStructures\BasicDataStructures\obj\Debug\net8.0\BasicDataStructures.AssemblyInfo.cs
+C:\Users\kulik\source\repos\BasicDataStructures\BasicDataStructures\obj\Debug\net8.0\BasicDataStructures.csproj.CoreCompileInputs.cache
+C:\Users\kulik\source\repos\BasicDataStructures\BasicDataStructures\obj\Debug\net8.0\BasicDataStructures.dll
+C:\Users\kulik\source\repos\BasicDataStructures\BasicDataStructures\obj\Debug\net8.0\refint\BasicDataStructures.dll
+C:\Users\kulik\source\repos\BasicDataStructures\BasicDataStructures\obj\Debug\net8.0\BasicDataStructures.pdb
+C:\Users\kulik\source\repos\BasicDataStructures\BasicDataStructures\obj\Debug\net8.0\BasicDataStructures.genruntimeconfig.cache
+C:\Users\kulik\source\repos\BasicDataStructures\BasicDataStructures\obj\Debug\net8.0\ref\BasicDataStructures.dll
